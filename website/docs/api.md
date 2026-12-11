@@ -311,7 +311,7 @@ curl -s -X POST \
   - 小売が注文時に選択した納品を希望する日
 - orders_products.estimated_delivery_date
   - 通常納期
-  - 注文時にタノミマスターのシステムが商品ごとに設定された通常納期日数を参考にし、自動で算出した日付。
+  - 注文時にタノミマスターのシステムが商品ごとに設定された通常納期日数を参考にし、自動で算出した日付
 - orders_products.official_estimated_delivery_date
   - 納期回答
   - メーカーが納期日を登録した内容
