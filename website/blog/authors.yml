@@ -1,3 +1,11 @@
+matsubokkuri:
+  name: Yuki Matsukura
+minowa:
+  name: Shintaro Minowa
+takahashi:
+  name: Mayu Takahashi
+morimorihoge:
+  name: Masato Mori
 seya:
   name: Noriaki Seya
   image_url: https://github.com/NoriakiSeyaCrt.png
@@ -13,3 +21,8 @@ furukawa:
   image_url: https://github.com/erenCRT045.png
   socials:
     github: erenCRT045
+maki:
+  name: Haruka Maki
+  image_url: https://github.com/hr-maki-CRT.png
+  socials:
+    github: hr-maki-CRT
